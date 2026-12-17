@@ -4,7 +4,7 @@
 
 # Layan BinShaheen
 
-**Artificial Intelligence Student · Riyadh, Saudi Arabia**
+**Artificial Intelligence Graduate · First-Class Honors · Riyadh, Saudi Arabia**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-25CED1?style=flat-square&logo=linkedin&logoColor=25313B)](https://www.linkedin.com/in/layan-binshaheen)
 
@@ -12,7 +12,7 @@
 
 ## About me
 
-I'm an Artificial Intelligence student at **Princess Nourah bint Abdulrahman University**. I enjoy turning data and AI concepts into working applications, from model evaluation and experimentation to software integration, testing, and interactive user experiences.
+I'm an **Artificial Intelligence graduate with First-Class Honors** from Princess Nourah bint Abdulrahman University. I have hands-on experience building AI-powered applications through technical training and academic projects, including machine learning, deep learning, generative AI, retrieval-augmented generation (RAG), LLM applications, and multi-agent workflows. My experience also includes model evaluation, software integration, and enterprise process automation exposure at SABIC.
 
 I'm interested in entry-level opportunities across **AI/ML, data science, and software engineering**, with practical experience in collaborative AI systems, technical quality assurance and reproducible experiments.
 
@@ -20,9 +20,16 @@ I'm interested in entry-level opportunities across **AI/ML, data science, and so
 
 | Program | Institution |
 | :--- | :--- |
-| Artificial Intelligence | Princess Nourah bint Abdulrahman University |
-| Data Sciences & Artificial Intelligence Bootcamp | Tuwaiq Academy |
+| Bachelor of Artificial Intelligence Sciences — First-Class Honors, GPA: 4.77/5 (Aug 2022–May 2026) | Princess Nourah bint Abdulrahman University |
+| Data Science & Artificial Intelligence Bootcamp | Tuwaiq Academy |
 | AI Engineering Bootcamp | Saudi Digital Academy |
+
+## Professional experience
+
+**ERP & Process Automation Co-op — SABIC** · Jan–Apr 2026
+
+- Contributed to defining requirements for a RAG-based chatbot supporting Finance & Controlling period-end closing activities.
+- Gained hands-on training in UiPath RPA and exposure to SAP ERP and enterprise business processes.
 
 ## Featured projects
 
@@ -68,14 +75,23 @@ Selected coursework and training projects; public code links are not currently l
 - **PCA & Clustering — Unsupervised Learning:** Validated results against exported data, created reproducibility and automated data-checking scripts, and contributed to CI and browser testing for an interactive demonstration using synthetic data.
 - **Supply Chain Disruption Prediction — Supervised Learning:** Evaluated Categorical Naive Bayes using discretization and smoothing experiments, stratified cross-validation, and F1-score; retained baseline parameters when experiments showed no meaningful improvement.
 
+## Other selected AI projects
+
+Selected work from my CV; public code links are not listed here.
+
+- **AI-Powered RFP Intelligence Assistant (2026):** Built a RAG application with LangChain, ChromaDB, GPT-4o-mini and FastAPI; implemented document processing and source citations, and evaluated retrieval and response quality.
+- **Multi-Agent AI Poster Generator (2026):** Designed a multi-agent application combining text generation, image generation and adaptive layout for product advertisements.
+- **AI-Powered Recipe Generator & Calorie Calculator:** Calorie-driven ingredient recommendations, GPT-2 recipe generation and Stable Diffusion meal images.
+- **Fake News Detection:** Trained and compared CNN and LSTM models with NLP preprocessing for text classification.
+
 ## Technical skills
 
 | Area | Hands-on experience |
 | :--- | :--- |
-| Programming & analytics | Python, Pandas, NumPy, Jupyter, Matplotlib, Seaborn, Plotly |
+| Programming & analytics | Python, Java, SQL, Pandas, NumPy, Jupyter, Matplotlib, Seaborn, Plotly |
 | Machine learning | Scikit-learn, classification, regression, clustering, PCA, feature engineering, cross-validation |
-| AI & deep learning | BKT, adaptive learning, generative AI systems, ANN data preparation, computer vision evaluation, PatchCore |
-| Software & integration | Streamlit, API integration, Git, GitHub, GitHub Actions, automated testing, QA, reproducible experiments |
+| AI & deep learning | Deep Learning, NLP, PyTorch, TensorFlow, Hugging Face, RAG, LLMs, prompt engineering, LangChain, ChromaDB, BKT, adaptive learning, computer vision evaluation, PatchCore |
+| Software & integration | Streamlit, FastAPI, API integration, Git, GitHub, GitHub Actions, automated testing, QA, reproducible experiments, UiPath (RPA training), SAP ERP (exposure) |
 | Collaborative project technologies | FastAPI, PostgreSQL, Flutter, React, TypeScript, Vitest and Playwright |
 
 <div align="center">
@@ -83,6 +99,12 @@ Selected coursework and training projects; public code links are not currently l
 ![Python](https://img.shields.io/badge/Python-25CED1?style=flat-square&logo=python&logoColor=25313B) ![Data Science](https://img.shields.io/badge/Data%20Science-FCEADE?style=flat-square&logoColor=25313B) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF8A5B?style=flat-square&logoColor=25313B) ![GitHub](https://img.shields.io/badge/GitHub-EA526F?style=flat-square&logo=github&logoColor=25313B)
 
 </div>
+
+## Recognition & community
+
+- **NVIDIA-Certified Associate: Accelerated Data Science**
+- **Arduino Track Trainer — Innovation Center (CCIS):** Delivered Arduino workshops and mentored student electronics and programming projects (Aug–Dec 2025).
+- **Innovation Program Participant — Saudi Energy:** Collaborated with engineers and multidisciplinary teams on real-world business challenges (Feb 2025).
 
 ---
 
